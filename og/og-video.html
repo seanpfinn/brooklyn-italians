@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Brooklyn Italians OG video</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Hanken+Grotesk:wght@500;600;700&family=Noto+Serif:ital,wght@1,600&family=Noto+Serif+SC:wght@600&family=Noto+Naskh+Arabic:wght@600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#0E1024}
+#stage{position:relative;width:1200px;height:630px;overflow:hidden;background:#0E1024;font-family:'Hanken Grotesk',sans-serif;color:#fff}
+#photo{position:absolute;inset:-4%;background:url(og-hero.jpg) 62% 40%/cover;will-change:transform,opacity}
+#shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,16,36,.95) 0%,rgba(14,16,36,.8) 42%,rgba(14,16,36,.25) 75%,rgba(14,16,36,.35) 100%),linear-gradient(0deg,rgba(14,16,36,.9),rgba(14,16,36,0) 40%)}
+#brand{position:absolute;left:64px;top:44px;display:flex;align-items:center;gap:14px;will-change:transform,opacity}
+#brand img{width:64px;height:64px}
+#brand b{display:block;font:800 30px/1 'Big Shoulders Display';text-transform:uppercase;letter-spacing:.02em}
+#brand small{display:block;margin-top:5px;font:600 14px/1 'Hanken Grotesk';letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+#board{position:absolute;left:64px;top:150px;padding:20px 36px 26px;border-radius:26px;background:rgba(6,8,22,.66);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 0 40px rgba(0,0,0,.6),0 30px 60px rgba(0,0,0,.4);will-change:transform,opacity}
+.arc{position:absolute;top:10%;height:80%;width:28px;overflow:visible}
+.arc path{fill:none;stroke-width:7;stroke-linecap:round;stroke-dasharray:240}
+.arc.l{left:-9px}.arc.r{right:-9px}
+.arc.l path{stroke:#B8F5C8;filter:drop-shadow(0 0 3px #3BD46A) drop-shadow(0 0 10px #1F9A48)}
+.arc.r path{stroke:#FFD0D3;filter:drop-shadow(0 0 3px #FF4B55) drop-shadow(0 0 10px #D0212C)}
+#chant{display:grid;height:96px;font:italic 600 84px/1.12 'Noto Serif',serif}
+.w{grid-area:1/1;justify-self:start;white-space:nowrap;color:#3B4366;opacity:0}
+.w.lit{color:#F4F8FF;text-shadow:0 0 1px #fff,0 0 8px #8DB8FF,0 0 18px #3D7DFF,0 0 38px #1E5BDF,0 0 70px rgba(30,91,223,.6)}
+.w.zh{font-family:'Noto Serif SC',serif;font-style:normal;letter-spacing:.06em}
+.w.ar{font-family:'Noto Naskh Arabic',serif;font-style:normal}
+#city{display:block;font:800 172px/.86 'Big Shoulders Display';text-transform:uppercase;letter-spacing:.015em;color:#4A2630}
+#city.lit{color:#FFF1F1;text-shadow:0 0 1px #fff,0 0 8px #FF8A90,0 0 20px #FF3B45,0 0 44px #D61F2A,0 0 90px rgba(214,31,42,.55)}
+#plaque{position:absolute;left:64px;top:470px;display:flex;gap:14px;padding:10px 16px;border-radius:6px;background:linear-gradient(180deg,#E9C76A,#C9962E);color:#2B1E06;font:800 18px/1.1 'Big Shoulders Display';letter-spacing:.08em;text-transform:uppercase;box-shadow:0 6px 18px rgba(0,0,0,.35);will-change:transform,opacity}
+#ticker{position:absolute;left:0;right:0;bottom:0;height:46px;background:#013370;overflow:hidden;will-change:opacity}
+#tt{position:absolute;top:0;left:0;white-space:nowrap;font:800 20px/46px 'Big Shoulders Display';letter-spacing:.1em;text-transform:uppercase;will-change:transform}
+#tt span{margin-right:40px}#tt i{font-style:normal;color:#FF8F95;margin-right:40px}
+#bar{position:absolute;right:56px;bottom:72px;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(14,16,36,.94);box-shadow:0 14px 40px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.12);will-change:transform,opacity}
+#bar img{width:44px;height:44px;margin:0 4px}
+#bar .tb{display:flex;flex-direction:column;align-items:center;gap:3px;width:62px;font:600 12px/1 'Hanken Grotesk';color:rgba(255,255,255,.8)}
+#bar svg{width:20px;height:20px}
+#bar .cta{padding:0 20px;height:46px;display:flex;align-items:center;border-radius:999px;background:#CD212A;font:700 16px/1 'Hanken Grotesk'}
+</style></head><body>
+<div id="stage">
+  <div id="photo"></div><div id="shade"></div>
+  <div id="brand"><img src="../img/crest-256.png" alt=""><div><b>Brooklyn Italians</b><small>Soccer Club · Founded 1949</small></div></div>
+  <div id="board">
+    <svg class="arc l" viewBox="0 0 26 100" preserveAspectRatio="none"><path id="al" d="M20 4 Q2 50 20 96"/></svg>
+    <svg class="arc r" viewBox="0 0 26 100" preserveAspectRatio="none"><path id="ar" d="M6 4 Q24 50 6 96"/></svg>
+    <div id="chant">
+      <span class="w">Forza</span><span class="w">Vamos</span><span class="w">Πάμε</span><span class="w zh">加油</span><span class="w ar" dir="rtl">يلا يا</span><span class="w">Força</span><span class="w">Forza</span>
+    </div>
+    <span id="city">Brooklyn</span>
+  </div>
+  <div id="plaque"><span>U.S. Open Cup champions 1979 &amp; 1991</span><span>·</span><span>Founded 1949</span></div>
+  <div id="bar"><img src="../img/crest-128.png" alt="">
+    <span class="tb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6"/></svg>Path</span>
+    <span class="tb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0zM12 14v4M8 20h8M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>Story</span>
+    <span class="tb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>News</span>
+    <span class="cta">Book a tryout</span></div>
+  <div id="ticker"><div id="tt"></div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const items=['Forza Brooklyn','U.S. Open Cup champions 1979 &amp; 1991','Founded 1949','Official New York Red Bulls academy club','USL Academy League','FirstPoint USA college pathway','Scuola Calcio','We are Brooklyn'];
+const seq=items.map(s=>`<span>${s}</span><i>★</i>`).join('');$('tt').innerHTML=seq+seq+seq;
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ease=x=>1-Math.pow(1-clamp(x),3);
+const spring=x=>{x=clamp(x);return 1-Math.exp(-6.5*x)*Math.cos(9*x)};
+const fade=(t,s,d=.25)=>clamp((t-s)/d);
+// deterministic flicker: lit after `on`, with stutter in first 0.3s
+const FL=[1,0,1,1,0,0,1,0,1,1,1,0,1,1,1,1];
+function flick(t,on){const lt=t-on;if(lt<0)return false;if(lt>=.32)return true;return !!FL[Math.floor(lt*50)%FL.length]}
+const words=[...document.querySelectorAll('.w')];const W0=1.9,STEP=.75;
+let tickW=0;
+function render(t){
+  const f=Math.round(t*60);
+  $('photo').style.opacity=ease(t/.6);
+  const sc=1.10-.08*ease(t/8);$('photo').style.transform=`translate3d(0,0,0) scale(${sc})`;
+  const bo=fade(t,.25,.3);$('brand').style.opacity=bo;$('brand').style.transform=`translate3d(0,${(1-ease((t-.25)/.6))*-14}px,0)`;
+  const bs=spring((t-.4)/1.1);$('board').style.opacity=fade(t,.4,.3);$('board').style.transform=`translate3d(0,${(1-bs)*28}px,0) scale(${.96+.04*bs})`;
+  const ad=240*(1-ease((t-.8)/.9));$('al').style.strokeDashoffset=ad;$('ar').style.strokeDashoffset=ad;
+  $('city').classList.toggle('lit',flick(t,1.4));
+  words.forEach((w,i)=>{const on=W0+i*STEP,off=i<words.length-1?on+STEP-.12:99;
+    const vis=t>=on&&t<off+.12;w.style.opacity=vis?1:0;
+    const lit=t<off?flick(t,on):false;
+    w.classList.toggle('lit',vis&&lit);});
+  const po=fade(t,2.2,.3);$('plaque').style.opacity=po;$('plaque').style.transform=`translate3d(0,${(1-ease((t-2.2)/.6))*16}px,0)`;
+  $('ticker').style.opacity=fade(t,.8,.3);
+  const x=-(Math.max(0,f-48));$('tt').style.transform=`translate3d(${x}px,0,0)`;
+  const tb=spring((t-6.6)/.9);$('bar').style.opacity=fade(t,6.6,.25);$('bar').style.transform=`translate3d(0,${(1-tb)*120}px,0)`;
+}
+window.render=render;render(0);
+</script></body></html>
