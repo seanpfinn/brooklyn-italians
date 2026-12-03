@@ -6,7 +6,7 @@
 
 A single-file concept homepage for **brooklynitalians.org**, the Squarespace site of the Brooklyn Italians Soccer Club (founded 1949; U.S. Open Cup champions 1979 and 1991; official New York Red Bulls academy club).
 
-**Live preview:** {{PREVIEW_URL}}
+**Live preview:** https://brooklyn-italians.vercel.app
 
 ## Concept
 
@@ -72,4 +72,4 @@ Beats: the night photo pushes in → crest and wordmark → the sign board sprin
 - `og:url` and the canonical point at the deploy URL until launch, so Facebook and LinkedIn don't re-scrape the old site.
 - Full Open Graph image + video tags, Twitter large card, `robots` with large previews, `geo` tags, icons and manifest.
 - JSON-LD `@graph`: `WebSite`, `WebPage`, `ImageObject`, `VideoObject` (PT8S), `SportsClub` (founding date, awards, programs, socials). No FAQ markup because the page has no FAQ; no review markup.
-- **At launch:** find-and-replace `{{PREVIEW_URL}}` with `https://www.brooklynitalians.org` in `index.html` (or rebuild with `python3 build/build.py https://www.brooklynitalians.org`), then run the URL through the Facebook Sharing Debugger.
+- **At launch:** find-and-replace `https://brooklyn-italians.vercel.app` with `https://www.brooklynitalians.org` in `index.html` (or rebuild with `python3 build/build.py https://www.brooklynitalians.org`), then run the URL through the Facebook Sharing Debugger.
